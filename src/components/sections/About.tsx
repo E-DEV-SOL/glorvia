@@ -1,13 +1,11 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { MessageSquare } from "lucide-react";
 
 import { TextReveal } from "@/components/motion/text-reveal";
 import { Button } from "@/components/ui/button";
-import { ABOUT_CONTENT, BRAND_INFO } from "@/data/site-content";
+import { ABOUT_CONTENT } from "@/data/site-content";
 import { cn } from "@/lib/utils";
 
 export function About() {
@@ -49,8 +47,6 @@ export function About() {
               </h2>
             </div>
 
-            
-
             <p
               aria-label="Glorvia Media"
               className="flex flex-wrap items-baseline gap-x-3 pt-1 font-logo text-4xl font-black tracking-tight text-foreground sm:pt-2 sm:text-6xl"
@@ -79,17 +75,6 @@ export function About() {
                 className="inline-block text-primary"
               />
             </p>
-            {/* <Button
-              variant="nav"
-              size="sm"
-              className="px-5 text-sm font-medium"
-              asChild
-            >
-              <Link href="#contact">
-                <MessageSquare className="h-4 w-4" />
-                <span>Collaborer avec {BRAND_INFO.name}</span>
-              </Link>
-            </Button> */}
           </div>
 
           <div className="space-y-8 lg:col-span-7">

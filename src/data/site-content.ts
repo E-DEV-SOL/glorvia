@@ -651,7 +651,7 @@ export const SCHEMA_ORG_METADATA: SchemaOrgMetadata = {
   description:
     'Agence créative spécialisée dans la production média, la création de contenu digital (Reels 9:16, campagnes 16:9), la photographie et le branding.',
   url: '[À COMPLÉTER — URL officielle du site]',
-  image: '/images/portfolio-1.svg',
+  image: '/images/hero-standout.jpg',
   sameAs: ['https://www.instagram.com/glorviamedia/'],
   address: {
     '@type': 'PostalAddress',
@@ -697,7 +697,7 @@ export const SEO_METADATA: SeoMetadata = {
     title: 'Glorvia Media (@glorviamedia) — Production Média & Contenu Digital',
     description:
       'Découvrez les réalisations de Glorvia Media : vidéos, Reels 9:16, campagnes 16:9, branding et direction artistique.',
-    imageUrl: '/images/portfolio-2.svg',
+    imageUrl: '/images/hero-standout.jpg',
     imageAlt: 'Glorvia Media — Portfolio et studio de création digitale',
   },
   twitter: {
@@ -706,7 +706,7 @@ export const SEO_METADATA: SeoMetadata = {
     description:
       'Production vidéo, Reels 9:16, social media et branding pour marques ambitieuses.',
     creator: '@glorviamedia',
-    imageUrl: '/images/portfolio-2.svg',
+    imageUrl: '/images/hero-standout.jpg',
   },
   schemaOrg: SCHEMA_ORG_METADATA,
 };

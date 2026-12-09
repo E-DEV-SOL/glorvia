@@ -132,3 +132,8 @@
 {"timestamp":"01:26:06.314","source":"Server","level":"LOG","message":"✓ Compiled in 942ms"}
 {"timestamp":"01:26:06.947","source":"Server","level":"LOG","message":"✓ Compiled in 310ms"}
 {"timestamp":"01:26:07.460","source":"Server","level":"LOG","message":"✓ Compiled in 177ms"}
+{"timestamp":"01:28:19.605","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\FOUAD\\\\Documents\\\\GitHub\\\\glorvia\\\\.git\\\\objects\\\\72\\\\tmp_obj_KySjqa\")."}
+{"timestamp":"01:58:02.699","source":"Server","level":"LOG","message":"✓ Compiled in 1351ms"}
+{"timestamp":"01:58:04.252","source":"Server","level":"LOG","message":"✓ Compiled in 371ms"}
+{"timestamp":"01:58:05.482","source":"Server","level":"LOG","message":"✓ Compiled in 401ms"}
+{"timestamp":"02:00:13.511","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

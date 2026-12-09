@@ -15,9 +15,9 @@ glorvia-media/
     │   ├── page.tsx          # Page d'accueil complète (One-Page ou Hub)
     │   └── globals.css       # Variables Tailwind & styles globaux
     ├── components/
-    │   ├── layout/           # Navbar.tsx, Footer.tsx
-    │   ├── sections/         # Hero.tsx, BrandBanner.tsx, Stats.tsx, Services.tsx, Portfolio.tsx, Process.tsx, About.tsx, CtaSection.tsx, Contact.tsx
-    │   └── ui/               # Composants Shadcn + VideoModal.tsx, ProjectCard.tsx
+    │   ├── layout/           # Navbar.tsx, MobileAppNav.tsx, AppPageTransition.tsx, Footer.tsx
+    │   ├── sections/         # Hero.tsx, BrandBanner.tsx, Stats.tsx, Services.tsx, Process.tsx, About.tsx, CtaSection.tsx, Contact.tsx
+    │   └── ui/               # Composants Shadcn (button.tsx, input.tsx, label.tsx, textarea.tsx)
     ├── data/
     │   └── site-content.ts   # Textes, liens (@glorviamedia), services et projets
     └── types/
