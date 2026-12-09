@@ -1,0 +1,35 @@
+/* [project]/src/app/glacialindifference_7c0f4307.module.css [app-client] (css) */
+@font-face {
+  font-family: glacialIndifference;
+  src: url("../media/GlacialIndifference_Regular-s.p.15hvbsarhlsld.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: glacialIndifference;
+  src: url("../media/GlacialIndifference_Bold-s.p.25fpvaqj_tij0.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: glacialIndifference Fallback;
+  src: local(Arial);
+  ascent-override: 99.7%;
+  descent-override: 26.77%;
+  line-gap-override: 0.0%;
+  size-adjust: 100.3%;
+}
+
+.glacialindifference_7c0f4307-module__YNhOhq__className {
+  font-family: glacialIndifference, glacialIndifference Fallback;
+}
+
+.glacialindifference_7c0f4307-module__YNhOhq__variable {
+  --font-glacial: "glacialIndifference", "glacialIndifference Fallback";
+}
+
+/*# sourceMappingURL=src_app_glacialindifference_7c0f4307_module_css_1igg3k2-ikub5._.single.css.map*/

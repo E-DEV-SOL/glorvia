@@ -1,0 +1,43 @@
+/* [project]/src/app/poppinslogo_92bb29dc.module.css [app-client] (css) */
+@font-face {
+  font-family: poppinsLogo;
+  src: url("../media/Poppins_Bold-s.p.3raw8inii9jva.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: poppinsLogo;
+  src: url("../media/Poppins_ExtraBold-s.p.3qrzxqg0i1y27.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: poppinsLogo;
+  src: url("../media/Poppins_Black-s.p.0lb2kgy160jx7.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: poppinsLogo Fallback;
+  src: local(Arial);
+  ascent-override: 89.77%;
+  descent-override: 29.92%;
+  line-gap-override: 8.55%;
+  size-adjust: 116.97%;
+}
+
+.poppinslogo_92bb29dc-module__BMJmWG__className {
+  font-family: poppinsLogo, poppinsLogo Fallback;
+}
+
+.poppinslogo_92bb29dc-module__BMJmWG__variable {
+  --font-poppins-logo: "poppinsLogo", "poppinsLogo Fallback";
+}
+
+/*# sourceMappingURL=src_app_poppinslogo_92bb29dc_module_css_1igg3k2-ikub5._.single.css.map*/
