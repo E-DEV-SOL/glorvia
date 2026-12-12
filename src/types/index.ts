@@ -239,10 +239,13 @@ export interface FooterContent {
 export interface SeoOpenGraph {
   type: 'website';
   locale: string;
+  alternateLocales: string[];
   siteName: string;
   title: string;
   description: string;
   imageUrl: string;
+  imageWidth: number;
+  imageHeight: number;
   imageAlt: string;
 }
 
@@ -256,7 +259,7 @@ export interface SeoTwitter {
 
 export interface SchemaOrgAddress {
   '@type': 'PostalAddress';
-  addressLocality: string;
+  addressLocality?: string;
   addressCountry: string;
 }
 
@@ -266,17 +269,21 @@ export interface SchemaOrgContactPoint {
   email: string;
   telephone: string;
   availableLanguage: string[];
+  areaServed: string[];
 }
 
 export interface SchemaOrgMetadata {
   '@context': 'https://schema.org';
   '@type': 'ProfessionalService';
   name: string;
-  alternateName: string;
+  alternateName: string[];
   description: string;
   url: string;
+  logo: string;
   image: string;
   sameAs: string[];
+  knowsLanguage: string[];
+  areaServed: string[];
   address: SchemaOrgAddress;
   contactPoint: SchemaOrgContactPoint;
   serviceType: string[];

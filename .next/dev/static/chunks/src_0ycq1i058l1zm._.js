@@ -1310,17 +1310,34 @@ const SCHEMA_ORG_METADATA = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: 'Glorvia Media',
-    alternateName: '@glorviamedia',
-    description: 'Agence créative spécialisée dans la production média, la création de contenu digital (Reels 9:16, campagnes 16:9), la photographie et le branding.',
-    url: '[À COMPLÉTER — URL officielle du site]',
+    alternateName: [
+        '@glorviamedia',
+        'جلورفيا ميديا'
+    ],
+    description: 'Agence créative internationale (Maroc, MENA, Europe) spécialisée en content marketing, production vidéo, Reels 9:16, personal branding, social media, sites web SEO et media buying.',
+    url: 'https://glorviamedia.com',
+    logo: '/images/Logos/glorvia-mark.png',
     image: '/images/hero-standout.jpg',
     sameAs: [
-        'https://www.instagram.com/glorviamedia/'
+        'https://www.instagram.com/glorviamedia/',
+        'https://wa.me/212718574655'
+    ],
+    knowsLanguage: [
+        'fr',
+        'en',
+        'ar'
+    ],
+    areaServed: [
+        'MA',
+        'FR',
+        'AE',
+        'Europe',
+        'MENA',
+        'Worldwide'
     ],
     address: {
         '@type': 'PostalAddress',
-        addressLocality: '[À COMPLÉTER — Ville]',
-        addressCountry: '[À COMPLÉTER — Pays]'
+        addressCountry: 'MA'
     },
     contactPoint: {
         '@type': 'ContactPoint',
@@ -1328,45 +1345,90 @@ const SCHEMA_ORG_METADATA = {
         email: 'Contactglorvia@gmail.com',
         telephone: '+212 718-574655',
         availableLanguage: [
-            'French'
+            'French',
+            'English',
+            'Arabic'
+        ],
+        areaServed: [
+            'MA',
+            'FR',
+            'AE',
+            'Worldwide'
         ]
     },
     serviceType: [
-        'Production Vidéo',
-        'Création de Contenu Social Media',
-        'Branding & Identité Visuelle',
-        'Photographie & Direction Artistique'
+        'Personal Branding',
+        'Stratégie de Contenu / Content Marketing Strategy',
+        'Gestion Social Media / Social Media Management',
+        'Site Web & SEO / Web Design & SEO',
+        'Media Buying / Paid Social Advertising',
+        'Vidéographie & Filmmaking / Video Production & Reels 9:16',
+        'صناعة المحتوى والتسويق الرقمي والهوية البصرية'
     ]
 };
 const SEO_METADATA = {
-    title: 'Glorvia Media (@glorviamedia) — Production Média, Contenu Digital & Branding',
+    title: 'Glorvia Media (@glorviamedia) — Agence Content Marketing, Vidéo & Branding',
     titleTemplate: '%s | Glorvia Media',
-    description: 'Agence créative spécialisée dans la production vidéo, les Reels 9:16, la stratégie social media, la photographie et l’identité visuelle.',
+    description: 'Agence créative de content marketing au Maroc et à l’international (FR / EN / AR) : Personal Branding, Reels 9:16, Social Media, Sites Web & SEO, Media Buying et Filmmaking.',
     keywords: [
+        // Brand & French (National & Francophone)
         'Glorvia Media',
         'glorviamedia',
-        'agence créative',
-        'production vidéo',
-        'création de contenu',
-        'Reels Instagram',
-        'social media',
-        'branding',
-        'photographie'
+        'agence créative Maroc',
+        'agence content marketing',
+        'agence de production vidéo',
+        'Reels 9:16 Instagram TikTok',
+        'stratégie de contenu',
+        'gestion réseaux sociaux',
+        'personal branding',
+        'création site web SEO',
+        'media buying',
+        'vidéographie et filmmaking',
+        'direction artistique',
+        // English (International)
+        'creative media agency',
+        'content marketing agency Morocco',
+        'video production studio',
+        'short-form video agency',
+        'social media marketing agency',
+        'personal branding agency',
+        'brand identity and web SEO',
+        'paid media buying',
+        'filmmaking agency',
+        // Arabic (National & MENA)
+        'جلورفيا ميديا',
+        'وكالة إبداعية',
+        'التسويق بالمحتوى',
+        'إنتاج الفيديو',
+        'صناعة المحتوى الرقمي',
+        'إدارة حسابات التواصل الاجتماعي',
+        'الهوية البصرية',
+        'تصميم المواقع وتحسين محركات البحث',
+        'إعلانات ممولة'
     ],
-    siteUrl: '[À COMPLÉTER — URL du site]',
+    siteUrl: 'https://glorviamedia.com',
     openGraph: {
         type: 'website',
         locale: 'fr_FR',
+        alternateLocales: [
+            'fr_MA',
+            'en_US',
+            'en_GB',
+            'ar_MA',
+            'ar_AE'
+        ],
         siteName: 'Glorvia Media',
-        title: 'Glorvia Media (@glorviamedia) — Production Média & Contenu Digital',
-        description: 'Découvrez les réalisations de Glorvia Media : vidéos, Reels 9:16, campagnes 16:9, branding et direction artistique.',
+        title: 'Glorvia Media (@glorviamedia) — Content Marketing, Filmmaking & Branding',
+        description: 'Stratégie éditoriale, production vidéo 9:16 & 16:9, social media, sites web SEO et media buying au Maroc et à l’international.',
         imageUrl: '/images/hero-standout.jpg',
-        imageAlt: 'Glorvia Media — Portfolio et studio de création digitale'
+        imageWidth: 2752,
+        imageHeight: 1536,
+        imageAlt: 'Glorvia Media — Agence créative de content marketing et production média'
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Glorvia Media (@glorviamedia) — Agence Créative & Production Média',
-        description: 'Production vidéo, Reels 9:16, social media et branding pour marques ambitieuses.',
+        title: 'Glorvia Media (@glorviamedia) — Agence Créative & Content Marketing',
+        description: 'Personal Branding, Reels 9:16, Social Media, Sites Web & SEO, Media Buying et Filmmaking — Maroc & International.',
         creator: '@glorviamedia',
         imageUrl: '/images/hero-standout.jpg'
     },

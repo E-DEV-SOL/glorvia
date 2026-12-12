@@ -1,5 +1,12 @@
 {
   "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/GlacialIndifference_Regular-s.p.15hvbsarhlsld.woff2",
+      "static/media/GlacialIndifference_Bold-s.p.25fpvaqj_tij0.woff2",
+      "static/media/Poppins_Bold-s.p.3raw8inii9jva.woff2",
+      "static/media/Poppins_ExtraBold-s.p.3qrzxqg0i1y27.woff2",
+      "static/media/Poppins_Black-s.p.0lb2kgy160jx7.woff2"
+    ],
     "[project]/src/app/page": [
       "static/media/GlacialIndifference_Regular-s.p.15hvbsarhlsld.woff2",
       "static/media/GlacialIndifference_Bold-s.p.25fpvaqj_tij0.woff2",

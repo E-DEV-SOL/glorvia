@@ -2333,6 +2333,10 @@
     padding-top: var(--spacing);
   }
 
+  .pt-2 {
+    padding-top: calc(var(--spacing) * 2);
+  }
+
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
   }
@@ -2351,6 +2355,10 @@
 
   .pt-20 {
     padding-top: calc(var(--spacing) * 20);
+  }
+
+  .pt-24 {
+    padding-top: calc(var(--spacing) * 24);
   }
 
   .pr-2\.5 {
@@ -2391,6 +2399,10 @@
 
   .pb-24 {
     padding-bottom: calc(var(--spacing) * 24);
+  }
+
+  .pb-28 {
+    padding-bottom: calc(var(--spacing) * 28);
   }
 
   .pl-3 {
@@ -2472,6 +2484,10 @@
 
   .text-\[11px\] {
     font-size: 11px;
+  }
+
+  .text-\[clamp\(4\.5rem\,18vw\,8\.5rem\)\] {
+    font-size: clamp(4.5rem, 18vw, 8.5rem);
   }
 
   .text-\[clamp\(4rem\,20vw\,19rem\)\] {
@@ -4035,6 +4051,10 @@
 
     .lg\:pb-14 {
       padding-bottom: calc(var(--spacing) * 14);
+    }
+
+    .lg\:pb-24 {
+      padding-bottom: calc(var(--spacing) * 24);
     }
 
     .lg\:text-left {

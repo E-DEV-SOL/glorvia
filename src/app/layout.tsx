@@ -5,7 +5,8 @@ import { AppPageTransition } from "@/components/layout/AppPageTransition";
 import { Footer } from "@/components/layout/Footer";
 import { MobileAppNav } from "@/components/layout/MobileAppNav";
 import { Navbar } from "@/components/layout/Navbar";
-import { SCHEMA_ORG_METADATA, SEO_METADATA } from "@/data/site-content";
+import { BRAND_INFO, SEO_METADATA } from "@/data/site-content";
+import { buildStructuredDataGraph, getSiteUrl } from "@/lib/seo";
 import "./globals.css";
 
 const glacialIndifference = localFont({
@@ -47,9 +48,8 @@ const poppinsLogo = localFont({
   display: "swap",
 });
 
-const validSiteUrl = SEO_METADATA.siteUrl.startsWith("http")
-  ? new URL(SEO_METADATA.siteUrl)
-  : undefined;
+const siteUrl = getSiteUrl();
+const structuredDataGraph = buildStructuredDataGraph();
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -59,22 +59,49 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  ...(validSiteUrl ? { metadataBase: validSiteUrl } : {}),
+  metadataBase: new URL(siteUrl),
+  applicationName: BRAND_INFO.name,
   title: {
     default: SEO_METADATA.title,
     template: SEO_METADATA.titleTemplate,
   },
   description: SEO_METADATA.description,
   keywords: SEO_METADATA.keywords,
+  authors: [{ name: BRAND_INFO.name, url: siteUrl }],
+  creator: BRAND_INFO.name,
+  publisher: BRAND_INFO.name,
+  category: "marketing",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  icons: {
+    icon: "/icon.png",
+    apple: "/icon.png",
+  },
   openGraph: {
     type: SEO_METADATA.openGraph.type,
+    url: "/",
     locale: SEO_METADATA.openGraph.locale,
+    alternateLocale: SEO_METADATA.openGraph.alternateLocales,
     siteName: SEO_METADATA.openGraph.siteName,
     title: SEO_METADATA.openGraph.title,
     description: SEO_METADATA.openGraph.description,
     images: [
       {
         url: SEO_METADATA.openGraph.imageUrl,
+        width: SEO_METADATA.openGraph.imageWidth,
+        height: SEO_METADATA.openGraph.imageHeight,
         alt: SEO_METADATA.openGraph.imageAlt,
       },
     ],
@@ -85,6 +112,9 @@ export const metadata: Metadata = {
     description: SEO_METADATA.twitter.description,
     creator: SEO_METADATA.twitter.creator,
     images: [SEO_METADATA.twitter.imageUrl],
+  },
+  other: {
+    "content-language": "fr, en, ar",
   },
 };
 
@@ -102,7 +132,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(SCHEMA_ORG_METADATA),
+            __html: JSON.stringify(structuredDataGraph),
           }}
         />
         <div className="flex min-h-screen flex-col">
